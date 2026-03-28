@@ -1,0 +1,38 @@
+<Window xmlns="https://github.com/avaloniaui"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        mc:Ignorable="d" d:DesignWidth="800" d:DesignHeight="450"
+        x:Class="RepliCAT.MainWindow"
+        Title="RepliCAT">
+    
+    <Window.Background>
+        <ImageBrush Source="Assets/Replicat3.jpg" 
+                    Stretch="UniformToFill" 
+                    Opacity="0.9"/>
+    </Window.Background>
+
+    <StackPanel>
+    
+    
+    <TextBlock Foreground="AliceBlue" OpacityMask="Black" FontSize="33">RepliCat Start adding text and the cat will copy you</TextBlock>
+    
+
+
+
+       <TextBox x:Name="Texto" TextChanged="TextBox_TextChanged" Margin="50"></TextBox>
+    
+    <Image x:Name="Gato" Height="400" MaxWidth="270" Source="Assets/Replicat1.JPG"></Image>
+
+    
+    <TextBox x:Name="Copia"></TextBox>
+    
+    
+    </StackPanel>
+    
+   
+    
+
+   
+</Window>
+
